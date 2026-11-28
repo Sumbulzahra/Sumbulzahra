@@ -102,3 +102,7 @@ Detail-oriented **DevOps & Infrastructure Engineer** specializing in production 
   - Deployed containerized microservices with persistent storage (StatefulSets), NGINX Ingress routing, and Prometheus telemetry dashboards.
 - 🛠️ **[Enterprise Linux Backup & Maintenance Automation](https://github.com/Sumbulzahra)**
   - Automated cron-driven Python suite for secure system backup, log management, and system health checks.
+ 
+
+### 🏆 Certifications & Achievements
+- **Plan with DevOps** – *Microsoft Learn* (Issued Nov 2026) | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/Sumbulzahra-9246/AD2UFRU7?sharingId=59BBE3547CDB8251)
